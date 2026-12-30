@@ -1,0 +1,36 @@
+{
+    "schemaVersion":  1,
+    "version":  "1.1.9",
+    "tag":  "v1.1.9",
+    "minHostVersion":  "1.4.0.0",
+    "publishedAt":  "2026-12-30T02:56:15Z",
+    "releasePageUrl":  "https://github.com/chengxi032-eng/TM3D-Releases/releases/tag/v1.1.9",
+    "notes":  [
+                  "新增基于 GitHub Releases 的分层在线更新系统（优先 1.8MB 秒级热更新，宿主或资源变更自动整包更新）",
+                  "支持 jsDelivr CDN 与多镜像自动回退 + SHA-256 强校验与异常自动回滚",
+                  "顶栏新增版本胶囊与更新提醒，文件菜单新增手动检查更新入口",
+                  "包含 V1.1.8 多部件独立造型与发光混排、零支撑桌面立牌等全部能力"
+              ],
+    "mirrors":  [
+                    "https://gh-proxy.com/",
+                    "https://mirror.ghproxy.com/"
+                ],
+    "assets":  {
+                   "html":  {
+                                "name":  "Temo3D.html",
+                                "url":  "https://github.com/chengxi032-eng/TM3D-Releases/releases/download/v1.1.9/Temo3D.html",
+                                "size":  1812906,
+                                "sha256":  "9c091f13c02be28771009dba543912149b2f98fc7850b5f8e29f3ea175646ac0"
+                            },
+                   "portableZip":  {
+                                       "name":  "Temo3D-Portable.zip",
+                                       "url":  "https://github.com/chengxi032-eng/TM3D-Releases/releases/download/v1.1.9/Temo3D-Portable.zip",
+                                       "size":  6959362,
+                                       "sha256":  "b111933e2b7ee99fb853a001d0334d929096f163d0adda4ebe881d3edc817fe5"
+                                   }
+               },
+    "requiredFiles":  [
+                          "app/fonts/noto-sans-sc-black.woff2",
+                          "app/data/hanzi-medians.json"
+                      ]
+}
