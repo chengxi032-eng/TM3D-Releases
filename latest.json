@@ -1,15 +1,17 @@
 {
     "schemaVersion":  1,
-    "version":  "1.1.9",
-    "tag":  "v1.1.9",
+    "version":  "1.1.10",
+    "tag":  "v1.1.10",
     "minHostVersion":  "1.4.0.0",
-    "publishedAt":  "2026-12-30T02:56:15Z",
-    "releasePageUrl":  "https://github.com/chengxi032-eng/TM3D-Releases/releases/tag/v1.1.9",
+    "publishedAt":  "2026-12-30T07:08:44Z",
+    "releasePageUrl":  "https://github.com/chengxi032-eng/TM3D-Releases/releases/tag/v1.1.10",
     "notes":  [
-                  "新增基于 GitHub Releases 的分层在线更新系统（优先 1.8MB 秒级热更新，宿主或资源变更自动整包更新）",
-                  "支持 jsDelivr CDN 与多镜像自动回退 + SHA-256 强校验与异常自动回滚",
-                  "顶栏新增版本胶囊与更新提醒，文件菜单新增手动检查更新入口",
-                  "包含 V1.1.8 多部件独立造型与发光混排、零支撑桌面立牌等全部能力"
+                  "尖角字重构为「字体中心线为尖脊 + CGAL 精确 CDT」引擎，结合凹角 Hub-Snap 与内法线射线约束，彻底消除平顶、交汇折纸凹坑与圆角锯齿（全字体 flat = 0.0000 mm²）",
+                  "梯形 / 斜角 / 钻石 / 圆角字全面升级为 CGAL 多阈值精确等距截层直骨架（含双色嵌入字芯），告别内凹圆角肩线缺口与斜笔画波纹",
+                  "起鼓字与气球膨胀字升级为屏蔽泊松光滑膨胀场 + 切向松弛，岩石字升级为逐字高精柔和风化起伏岩（polySmax 光滑融合）并分离底壁/顶面法线，彻底消除竖壁暗纹",
+                  "奶酪字新增 5 轮 3D 索引曲面切向光顺 + 解析 SDF 回投影并隔离底面法线，消除凹坑口星状锯齿",
+                  "弧面字升级为精确矢量外轮廓 + Y 向加密柱面拱顶，梯田字修复顶层细笔画截断角柱，等值环提取器新增保角回投影平滑",
+                  "高度场与奶酪字导出时自动加密步长至 0.22–0.35 mm（预览保持流畅），全 17 种立体字型及双色嵌入均通过 100% 水密流形校验"
               ],
     "mirrors":  [
                     "https://gh-proxy.com/",
@@ -18,15 +20,15 @@
     "assets":  {
                    "html":  {
                                 "name":  "Temo3D.html",
-                                "url":  "https://github.com/chengxi032-eng/TM3D-Releases/releases/download/v1.1.9/Temo3D.html",
-                                "size":  1812906,
-                                "sha256":  "9c091f13c02be28771009dba543912149b2f98fc7850b5f8e29f3ea175646ac0"
+                                "url":  "https://github.com/chengxi032-eng/TM3D-Releases/releases/download/v1.1.10/Temo3D.html",
+                                "size":  4054412,
+                                "sha256":  "a9da915b96761624775f3b04887975197e212bf22190a9da0b8a716f5e41a6e0"
                             },
                    "portableZip":  {
                                        "name":  "Temo3D-Portable.zip",
-                                       "url":  "https://github.com/chengxi032-eng/TM3D-Releases/releases/download/v1.1.9/Temo3D-Portable.zip",
-                                       "size":  6959362,
-                                       "sha256":  "b111933e2b7ee99fb853a001d0334d929096f163d0adda4ebe881d3edc817fe5"
+                                       "url":  "https://github.com/chengxi032-eng/TM3D-Releases/releases/download/v1.1.10/Temo3D-Portable.zip",
+                                       "size":  7690208,
+                                       "sha256":  "d972315231147c0734dab53e11c2f09a83187026c69a69af36d09aba34c08a4f"
                                    }
                },
     "requiredFiles":  [
